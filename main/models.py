@@ -12,11 +12,11 @@ class Category(models.Model):
             self.slug = slugify(self.name)
         super().save(*args, **kwargs)
 
-    def __str(self):
+    def __str__(self):
         return self.name
     
 class Size(models.Model):
-    name = models.CharField(max_length=20)
+    name = models.CharField(max_length=25)
 
 
     def __str__(self):
